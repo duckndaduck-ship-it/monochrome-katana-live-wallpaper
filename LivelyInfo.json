@@ -1,0 +1,14 @@
+{
+  "AppVersion": "1.0.0",
+  "Title": "Monochrome Katana: Widgets",
+  "Thumbnail": "",
+  "Preview": "",
+  "Desc": "Monochrome Katana live wallpaper with HUD, cursor trail, and music widget.",
+  "Author": "",
+  "License": "",
+  "Contact": "",
+  "Type": 1,
+  "FileName": "index.html",
+  "Arguments": "--system-information --pause-event true",
+  "IsAbsolutePath": false
+}

@@ -1,0 +1,26 @@
+{
+  "unitSelect": {
+    "type": "dropdown",
+    "text": "Temperature Unit",
+    "value": 0,
+    "options": [
+      "Fahrenheit (\u00b0F)",
+      "Celsius (\u00b0C)"
+    ]
+  },
+  "latInput": {
+    "type": "textbox",
+    "text": "Latitude",
+    "value": "38.2527"
+  },
+  "lonInput": {
+    "type": "textbox",
+    "text": "Longitude",
+    "value": "-85.7585"
+  },
+  "trailToggle": {
+    "type": "checkbox",
+    "text": "Cursor Trail",
+    "value": true
+  }
+}
