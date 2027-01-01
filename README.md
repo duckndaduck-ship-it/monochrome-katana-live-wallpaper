@@ -1,7 +1,7 @@
 # Monochrome Katana: Widgets
 
 A monochrome katana live wallpaper and browser widget bundle built for **Lively Wallpaper** (and optionally hosted on **Netlify** for HTTPS embed support). It pairs a looping MP4 background with a top HUD pill (clock, Open-Meteo weather, optional Lively system telemetry), a fading cursor trail, and a collapsible music widget.
-
+https://monochrome-katana-live-wallpaper.netlify.app
 ## What We Built
 
 - **Top HUD Pill (`#notch-hud`)**: Displays the live clock, Open-Meteo weather (`°F` / `°C` with configurable latitude/longitude), optional Lively system usage (`CPU` / `RAM`), and a **Music** panel toggle.
