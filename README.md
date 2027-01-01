@@ -1,3 +1,6 @@
+u can deadass load from a site on lively wallpaper use the netlify link or make ur own link
+
+
 # Monochrome Katana: Widgets
 
 A monochrome katana live wallpaper and browser widget bundle built for **Lively Wallpaper** (and optionally hosted on **Netlify** for HTTPS embed support). It pairs a looping MP4 background with a top HUD pill (clock, Open-Meteo weather, optional Lively system telemetry), a fading cursor trail, and a collapsible music widget.
